@@ -39,6 +39,7 @@ vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?security=tls&fp=
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?security=tls&type=tcp&packetEncoding=xudp&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&fp=chrome&encryption=none#LTE/5G TgOnly Все операторы 🇪🇺
 vless://f656c4b9-54dc-44cc-a142-e242ce687e56@78.159.250.83:443?flow=xtls-rprx-vision&security=tls&sni=dualarrow.net&alpn=http%2F1.1&fp=firefox#LTE/5G TgOnly Все операторы 🇪🇺
 hy2://cf0e8b75-5506-49ab-99a4-3760e32ee31e@dupecloud.cakecat.cc:4443/?hop_interval=10&sni=dupecloud.cakecat.cc#VLESSFORU donate node 🇩🇪
+hy2://71c06fbb-13e5-432b-bcbb-51510c7a7934@pukpukserver.cakecat.cc:4443/?hop_interval=10&sni=pukpukserver.cakecat.cc#EZ-X UI · LV_Hysteria2
 vless://e460e7b2-a146-4468-87ed-52510b2caae6@5.42.107.67:8881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabbccdd&type=grpc&serviceName=grpc-tunnel&fp=qq#tg:VLESSFORU 🇪🇪
 vless://e460e7b2-a146-4468-87ed-52510b2caae6@160.5.216.90:9889?security=reality&sni=dl.google.com&fp=qq&pbk=ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU&sid=aabb&type=grpc&serviceName=grpc-tunnel#tg:VLESSFORU 🇷🇸
 hysteria2://f5bb63d5-0690-4c05-b49f-8a169cf51bcd@poland1.on-nova.ru:443/?sni=poland1.on-nova.ru#tg:VLESSFORU 🇵🇱
