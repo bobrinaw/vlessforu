@@ -5,6 +5,7 @@
 #announce: 🔥 Серверов: 317 | Обновлено: 30.11.2026 10:17 | Обязательно подпишитесь на VlessForu❤️ в Телеграме! | ⚠️ LTE/5G для крайних случаев! Без торрентов! | 🚀 Top: ~3737.7 Mbps, ~292 ms
 #support-url: https://t.me/Vlessforu/95
 #profile-web-page-url: https://t.me/Vlessforu
+vless://aa149f62-ac9f-4b0b-9de6-99804355c4c7@lostcontrol.v6.army:62340?security=reality&type=xhttp&headerType=&path=%2F&host=lostcontrol.v6.army&mode=packet-up&sni=lostcontrol.v6.army&fp=chrome&pbk=b6rhjZDtLeSPolChjPHkuSFwG1rgLpHSOmJej2RLIlc&sid=63dde5bb136d24d1#я хз чё за сервер 🇳🇱🇩🇪
 vless://f0b1968e-98c8-49bd-8377-f7061a9b333d@144.31.239.148:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=W0InrsmHz2Ny0UzgCnM6Fkw8TppYqSwDIFdAW5LiuDw&security=reality&sid=06a5bf94fcb01c36&sni=fi1-serv.maxleshax.icu&type=tcp#tg:VLESSFORU 🇫🇮 ⚡
 vless://2b945ff2-9a39-40e8-9b4f-8582643f63e9@85.198.89.248:443?security=reality&sni=static.yandex.net&fp=firefox&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&sid=c44bcdb731f12c41&type=xhttp&host=kz.x8lab.org&path=%2Fapi%2Fv1%2Fdata&mode=auto#tg:VLESSFORU top speed 🇰🇿
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?sni=mother-earth.fyi#tg:VLESSFORU top ping 🇦🇪
