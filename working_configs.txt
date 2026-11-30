@@ -42,6 +42,7 @@ vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?security=tls&fp=
 vless://f656c4b9-54dc-44cc-a142-e242ce687e56@78.159.250.83:443?flow=xtls-rprx-vision&security=tls&sni=dualarrow.net&alpn=http%2F1.1&fp=firefox#LTE/5G TgOnly Все операторы 🇪🇺
 hysteria2://cf0e8b75-5506-49ab-99a4-3760e32ee31e@85.118.161.80:4443?sni=dupecloud.cakecat.cc#VLESSFORU donate node 🇩🇪
 hy2://cf0e8b75-5506-49ab-99a4-3760e32ee31e@dupecloud.cakecat.cc:4443/?sni=dupecloud.cakecat.cc#VLESSFORU donate node 🇩🇪
+hy2://71c06fbb-13e5-432b-bcbb-51510c7a7934@pukpukserver.cakecat.cc:4443/?hop_interval=10&sni=pukpukserver.cakecat.cc#EZ-X UI · LV_Hysteria2
 hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?security=tls&alpn=h3&insecure=0&sni=hy-chi.velo-vpn.org#tg:VLESSFORU 🇺🇸
 vless://5926b943-4538-4354-9eb6-716d5cae1aca@rehale.karzino-connected.com:8502?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=rehale.karzino-connected.com&fp=chrome&alpn=h2,http/1.1#tg:VLESSFORU 🇷🇺
 vless://d4c673ae-15b7-48d4-bf75-d708fd8dbb18@46.149.68.20:8457?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=sberbank.ru&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&sid=802d309a6102f126&fp=firefox#tg:VLESSFORU 🇩🇪
