@@ -38,6 +38,7 @@ vless://e460e7b2-a146-4468-87ed-52510b2caae6@176.108.245.21:9881?type=grpc&secur
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?security=tls&fp=chrome&sni=ktbglppbcjbtwbwidu.fcloudservices.site&type=tcp&headerType=none&path=/#LTE/5G TgOnly Все операторы 🇪🇺
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?security=tls&type=tcp&packetEncoding=xudp&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&fp=chrome&encryption=none#LTE/5G TgOnly Все операторы 🇪🇺
 vless://f656c4b9-54dc-44cc-a142-e242ce687e56@78.159.250.83:443?flow=xtls-rprx-vision&security=tls&sni=dualarrow.net&alpn=http%2F1.1&fp=firefox#LTE/5G TgOnly Все операторы 🇪🇺
+hy2://cf0e8b75-5506-49ab-99a4-3760e32ee31e@dupecloud.cakecat.cc:4443/?hop_interval=10&sni=dupecloud.cakecat.cc#autist · LV_Hysteria2
 vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@185.244.163.140:443?encryption=none&flow=xtls-rprx-vision&pbk=eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y&security=reality&sid=d04a832fdfb2bc11&sni=assets-ss-95.deep-aispb-analytics.com&type=tcp&fp=edge#tg:VLESSFORU 🇷🇺
 vless://e460e7b2-a146-4468-87ed-52510b2caae6@5.42.107.67:8881?security=reality&sni=dl.google.com&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabbccdd&type=grpc&serviceName=grpc-tunnel&fp=qq#tg:VLESSFORU 🇸🇪
 vless://5bbd37be-01ad-43ed-b8b7-37375e4bbedc@201.34.129.176:28038?encryption=none&security=tls&sni=v2.hiphopgen.globalinetforallalwaysandneverbanyoubelieveme.com&type=grpc&serviceName=v2-hiphopgen-globalinetforallalwaysandneverbanyoubelieveme-com&packetEncoding=xudp&fp=chrome#tg:VLESSFORU 🇩🇪
