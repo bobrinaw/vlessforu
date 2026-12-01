@@ -39,6 +39,7 @@ vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?security=tls&type
 vless://f656c4b9-54dc-44cc-a142-e242ce687e56@78.159.250.83:443?alpn=http%2F1.1&flow=xtls-rprx-vision&security=tls&sni=dualarrow.net&fp=edge#LTE/5G TgOnly Все операторы 🇪🇺
 vless://a371de46-7720-4e79-9df1-4e380ffbd022@87.242.94.45:8448?flow=xtls-rprx-vision&security=reality&sni=cdn175.whitenw.net&fp=firefox&pbk=D0UNiZXtNh5GpnNRWl8595qyfqNr8v9KENMnVJ3vsCM&sid=b615d8736170f5be&encryption=none&type=tcp#LTE/5G TgOnly Все операторы 🇪🇺
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?security=tls&fp=chrome&sni=ktbglppbcjbtwbwidu.fcloudservices.site&type=tcp&headerType=none&path=/#LTE/5G TgOnly Все операторы 🇪🇺
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@srvv.avirecloud.ru:10010/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=lesson4.schoolpizorbz.xyz&fp=chrome&security=reality&pbk=EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk&sid=0df067145606c0b0#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%232
 hysteria2://71c06fbb-13e5-432b-bcbb-51510c7a7934@5.230.174.171:4443?sni=pukpukserver.cakecat.cc&hop_interval=10#VLESSFORU donate node 🇩🇪
 hysteria2://71c06fbb-13e5-432b-bcbb-51510c7a7934@pukpukserver.cakecat.cc:4443#VLESSFORU donate node 🇩🇪
 vless://17dfe571-253a-4ad5-acb7-1c40e2692249@109.73.206.122:2443?security=reality&encryption=none&pbk=ebqnMco0yHnI3DLE_BfTTBbl6CRATn_c6sSw3D8VoG8&fp=firefox&type=tcp&sni=s2.slimerancher.pro&sid=35c028d9d9de#YT Бесплатный VPN tg:VLESSFORU 🇮🇪
