@@ -5,6 +5,7 @@
 #announce: 🔥 Серверов: 257 | Обновлено: 03.12.2026 12:23 | Обязательно подпишитесь на VlessForu❤️ в Телеграме! | ⚠️ LTE/5G для крайних случаев! Без торрентов! | 🚀 Top: ~3056.9 Mbps, ~305 ms
 #support-url: https://t.me/Vlessforu/95
 #profile-web-page-url: https://t.me/Vlessforu
+vless://189c0c83-032a-4209-9c0b-04bc6ddfc4af@958fbe5d.site:443?type=tcp&security=reality&sni=max.ru&fp=firefox&pbk=lkM6TUAgqgOYUcsnl6rycqfaL-GNYZyyEI3Zfu9-21s&sid=f2a54777ec76a14c&spx=%2F&flow=xtls-rprx-vision#Смешной сервер для всего 🇩🇪
 hysteria2://b84969fc-0d7d-428e-ac67-68feccfa2559@92.242.165.141:8443?sni=speedtestmark.com&alpn=h3#tg:VLESSFORU 🇬🇧 ⚡
 vless://85efb161-05b3-4329-a061-4a9acf11cd0c@152.234.247.49:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=1land.createfilestoragemkhr.info&fp=firefox&security=reality&pbk=uk_8uj0FyUdaYcQ2Onr7O-ftSCqJDDk63EzAr8hY8wA&sid=29455a3a790acbd0#tg:VLESSFORU top speed 🇫🇮
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.133.149.217:443?mode=gun&pbk=p-uqnzurdQ-GXtyoA96HCScLtnCllJnNzlFB2BHjunY&security=reality&serviceName=655b295c874d&sid=2529e7ac19bf2f65&sni=58b7c9g.nl27.h1clayd.shop&type=grpc&fp=random#tg:VLESSFORU top ping 🇳🇱
