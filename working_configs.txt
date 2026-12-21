@@ -5,6 +5,7 @@
 #announce: 🔥 Серверов: 120 | Обновлено: 21.12.2026 12:13 | Обязательно подпишитесь на VlessForu❤️ в Телеграме! | ⚠️ LTE/5G для крайних случаев! Без торрентов! | 🚀 Top: ~3072.9 Mbps, ~415 ms
 #support-url: https://t.me/Vlessforu/95
 #profile-web-page-url: https://t.me/Vlessforu
+naive+https://v2rc:627c3e3536978d71182fc06c@2.59.217.50:10005#naive🇳🇱
 hy2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.146:13337?insecure=1#tg:VLESSFORU 🇦🇪 ⚡
 vless://611f7695-ade0-48e5-89ff-ba60e8c6f164@116.206.95.179:2089?encryption=none&type=grpc&security=reality&serviceName=cas-gb&sni=archive.copperfield-notes.uk&pbk=zCKfJl1f7FdQaBjyMRqLC8pIFY1UgWzfCg2GKJucCk8&sid=48903a46&fp=qq#tg:VLESSFORU top speed 🇬🇧
 vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@188.68.220.238:443?flow=xtls-rprx-vision&security=reality&sni=tea-notes.online&pbk=7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do&sid=9b4763fb945788d6&fp=edge#tg:VLESSFORU top ping 🇸🇪
