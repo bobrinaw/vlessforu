@@ -5,8 +5,8 @@
 #announce: 🔥 Серверов: 172 | Обновлено: 23.12.2026 11:47 | Обязательно подпишитесь на VlessForu❤️ в Телеграме! | ⚠️ LTE/5G для крайних случаев! Без торрентов! | 🚀 Top: ~3112.3 Mbps, ~361 ms
 #support-url: https://t.me/Vlessforu/95
 #profile-web-page-url: https://t.me/Vlessforu
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#tg:VLESSFORU 🇳🇱 ⚡
-vless://2c6a3a26-6971-4011-8f09-3caa3338d775@app-sh-1.worlds-aii-agents.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=assets-sh-1.worlds-aii-agents.com&pbk=dHi5I5cJwSA87A6dOgt5opttqpXudUDt1tg3JX98tE8&sid=546e8403f5ba85cc&fp=chrome&spx=%2F#tg:VLESSFORU top speed 🇵🇱
+vless://f913272e-95f5-4b32-ad8f-310f1aec4dab@185.22.234.154:443?encryption=none&security=tls&sni=barberjob.org&fp=firefox&type=ws&host=barberjob.org&path=%2Fws%2F#tg:VLESSFORU 🇳🇱 ⚡
+vless://f913272e-95f5-4b32-ad8f-310f1aec4dab@185.86.145.40:5443?encryption=none&security=reality&type=tcp&flow=xtls-rprx-vision&fp=firefox&pbk=jUsh1nhmRzSt51GOSIdkDpS9vgH-pKVfLC--V0k3c&sni=r-nl-1-v2.dokomon.com&sid=efdd4e2f7510d814#tg:VLESSFORU top speed 🇵🇱
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?insecure=1&sni=mother-earth.fyi#tg:VLESSFORU top ping 🇦🇪
 vless://5095ba08-c0f6-4d16-9b5f-cf779988c582@cdngeya.chay.pro:443?type=xhttp&security=tls&sni=cdngeya.chay.pro&fp=firefox&alpn=h2,http/1.1&path=/api/uploadFile/&host=cdngeya.chay.pro&extra=%7B%22xmux%22%3A%7B%22cMaxLifetimeMs%22%3A300000,%22cMaxReuseTimes%22%3A100,%22maxConcurrency%22%3A%2216-32%22,%22maxConnections%22%3A0,%22hKeepAlivePeriod%22%3A30%7D,%22uplinkDataKey%22%3A%22X-Payload%22,%22uplinkHTTPMethod%22%3A%22GET%22,%22scMaxEachPostBytes%22%3A4096,%22uplinkDataPlacement%22%3A%22header%22%7D&mode=packet-up#LTE/5G Все операторы 🇪🇺
 vless://ada7e824-5efe-46f9-bbe9-0568f7798800@api-06.maxcdn.cx:443?type=grpc&security=reality&sni=api-06.maxcdn.cx&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&sid=316d0a3751f3122d&fp=firefox&serviceName=google.storage.v2.Storage&mode=multi#LTE/5G Все операторы 🇪🇺
