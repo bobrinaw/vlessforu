@@ -5,6 +5,7 @@
 #announce: 🔥 Серверов: 205 | Обновлено: 01.01.2027 00:06 | Обязательно подпишитесь на VlessForu❤️ в Телеграме! | ⚠️ LTE/5G для крайних случаев! Без торрентов! | 🚀 Top: ~3157.3 Mbps, ~316 ms
 #support-url: https://t.me/Vlessforu/95
 #profile-web-page-url: https://t.me/Vlessforu
+vpn://AAABd3jaJY9Nj4IwEIbv8yu4a2BaoEATDxtXrRhcdtX9iNkD0uKSIBjAz19v62YO75NpJzPPdl73qi2yXP1C2pbnrFcLdbNG1ny2DIu2EF_7d1o7jOZyPTiqIr3Es3FTp0k0-Ll_FMl9IroRvEjZqq7TYySgNmE22nRoUYaMewEiJwR5yHLknt7EWUYD7rp-wGXkMnhdrsyg_ayhBtRFIFlvTJuGCHGuiboQH8paE2OhxuxqnhE9EMQQCGp-gXB1uCA8HR7ANlWq1W6nXVXm_2q7w_fbeDAl0-skmUbyVi6o8B2y2vR3gfHps_HJH72kxf7WaLWqai5KzlNjh8_b0MGhxbmDMKnlsSnr3uxnWtyPbBLpxJB7PiKkqu3Krld1v1DqmFXlWZkbfXgAqbJkdg
 hysteria2://capadm541bb988%3AfWmRfOcUWJW7wS1SGhbAI1wv@89.163.239.238:8444?insecure=1&sni=vpn.local&obfs=salamander&obfs-password=3EVwb0oCVHdstdqF#tg:VLESSFORU 🇩🇪 ⚡
 vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@81.163.26.47:443?security=tls&sni=ro.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ro.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fro&fp=safari#tg:VLESSFORU top speed 🇷🇴
 vless://17ec08e9-4586-4641-acbd-0c6c3669db85@msk-bridge.vz-or.com:443?security=reality&encryption=none&pbk=RJETAkoZ6lowmwc5f0HtPy00c3dfojqQuypriLExXRE&fp=qq&type=grpc&serviceName=ads.x5.ru&sni=teamviewer.com&sid=abbcd128#tg:VLESSFORU top ping 🇳🇱
